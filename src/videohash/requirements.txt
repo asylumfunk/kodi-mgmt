@@ -1,0 +1,2 @@
+videohash
+Pillow==9.5.0
